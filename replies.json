@@ -1,11 +1,20 @@
 {
   "items": [
     {
-      "id": "HB-1130-2156",
+      "id": "HB-1031-1AD0",
       "state": "fixed",
       "date": "11.30",
-      "ver": "0.9.1",
-      "reply": "Merci pour le signalement ! Le godet de talus posé à l'envers près de la pelle de 22 t est corrigé dans la version 0.9.1. Steam met la démo à jour automatiquement — si le problème revient, n'hésitez pas à nous le redire."
+      "ver": "",
+      "reply": "",
+      "src": "discord"
+    },
+    {
+      "id": "HB-1031-403E",
+      "state": "fixed",
+      "date": "11.30",
+      "ver": "",
+      "reply": "",
+      "src": "discord"
     },
     {
       "id": "HB-1129-FCD0",
@@ -13,6 +22,13 @@
       "date": "11.29",
       "ver": "0.9.1",
       "reply": ""
+    },
+    {
+      "id": "HB-1130-2156",
+      "state": "fixed",
+      "date": "11.30",
+      "ver": "0.9.1",
+      "reply": "Merci pour le signalement ! Le godet de talus posé à l'envers près de la pelle de 22 t est corrigé dans la version 0.9.1. Steam met la démo à jour automatiquement — si le problème revient, n'hésitez pas à nous le redire."
     },
     {
       "id": "HI-1129-4719",
