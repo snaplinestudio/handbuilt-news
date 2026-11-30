@@ -71,11 +71,27 @@
       "reply": "Merci pour le signalement ! Le godet de talus posé à l'envers près de la pelle de 22 t est corrigé dans la version 0.9.1. Steam met la démo à jour automatiquement — si le problème revient, n'hésitez pas à nous le redire."
     },
     {
+      "id": "HB-1130-8BD0",
+      "state": "seen",
+      "date": "11.30",
+      "ver": "",
+      "reply": "",
+      "src": "discord"
+    },
+    {
       "id": "HB-1130-A6B0",
       "state": "fixed",
       "date": "11.30",
       "ver": "",
       "reply": "테스트 완료",
+      "src": "discord"
+    },
+    {
+      "id": "HB-1130-E0F9",
+      "state": "seen",
+      "date": "11.30",
+      "ver": "",
+      "reply": "",
       "src": "discord"
     },
     {
