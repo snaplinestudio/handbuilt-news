@@ -27,7 +27,8 @@ def call(path, params=None):
                 try: wait = float(json.loads(e.read().decode("utf-8")).get("retry_after", 1.0))
                 except Exception: pass
                 time.sleep(wait + 0.2); continue
-            if e.code in (403, 404): return None
+            if e.code in (401, 403, 404):
+                print(f"  ! {e.code} on {path} — check the bot is in the server and can see this channel"); return None
             raise
     return None
 
@@ -71,7 +72,9 @@ def main():
     items = {i["id"].upper(): i for i in data.get("items", []) if i.get("id")}
     found = 0
     for ch in chans:
-        for t in threads(guild, ch):
+        ts = threads(guild, ch)
+        print(f"channel {ch}: {len(ts)} threads")
+        for t in ts:
             msgs = call(f"/channels/{t['id']}/messages", {"limit": 100}) or []
             msgs.sort(key=lambda m: m["id"])
             if not msgs: continue
