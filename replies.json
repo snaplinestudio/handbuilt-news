@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "id": "HB-1031-0E7D",
+      "state": "fixed",
+      "date": "11.30",
+      "ver": "",
+      "reply": "",
+      "src": "discord"
+    },
+    {
       "id": "HB-1031-1AD0",
       "state": "fixed",
       "date": "11.30",
@@ -9,8 +17,40 @@
       "src": "discord"
     },
     {
+      "id": "HB-1031-1DC3",
+      "state": "seen",
+      "date": "11.30",
+      "ver": "",
+      "reply": "",
+      "src": "discord"
+    },
+    {
       "id": "HB-1031-403E",
       "state": "fixed",
+      "date": "11.30",
+      "ver": "",
+      "reply": "",
+      "src": "discord"
+    },
+    {
+      "id": "HB-1031-552D",
+      "state": "fixed",
+      "date": "11.30",
+      "ver": "",
+      "reply": "",
+      "src": "discord"
+    },
+    {
+      "id": "HB-1031-D4E1",
+      "state": "fixed",
+      "date": "11.30",
+      "ver": "",
+      "reply": "",
+      "src": "discord"
+    },
+    {
+      "id": "HB-1031-D5AA",
+      "state": "seen",
       "date": "11.30",
       "ver": "",
       "reply": "",
@@ -32,7 +72,7 @@
     },
     {
       "id": "HB-1130-A6B0",
-      "state": "",
+      "state": "fixed",
       "date": "11.30",
       "ver": "",
       "reply": "테스트 완료",
