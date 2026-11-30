@@ -1,0 +1,31 @@
+name: Sync replies from Discord
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-replies
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read replies from Discord
+        env:
+          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
+        run: python3 scripts/sync_replies.py
+      - name: Commit if changed
+        run: |
+          if git diff --quiet; then echo "nothing to commit"; exit 0; fi
+          git config user.name "handbuilt-replies-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add replies.json
+          git commit -m "답장 동기화 (Discord)"
+          git push
