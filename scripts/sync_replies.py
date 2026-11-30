@@ -3,7 +3,8 @@
 For every thread in the configured forum channels (bug reports, feedback):
   * finds the report number (HB-/HI-/HP-MMDD-XXXX) in the thread title or in the first (webhook) message
   * takes the latest message written by a developer (sync.json "devs") as the reply text
-  * takes the status from a developer's reaction on the first message:  👀 seen · 🔧 working · ✅ fixed
+  * takes the status from the forum post tag (✅ 수정 완료 Fixed …) or from a developer's reaction on the
+    first message:  👀 seen · 🔧 working · ✅ fixed — the stronger of the two wins
 Only developer messages are copied. Player messages are never written to this public repo.
 Entries added by hand to replies.json (no "src") are kept as they are.
 """
@@ -13,6 +14,22 @@ API = "https://discord.com/api/v10"
 TOKEN = os.environ.get("DISCORD_TOKEN", "").strip()
 CODE = re.compile(r"\bH[BIP]-\d{4}-[0-9A-F]{4}\b")
 STATES = [("✅", "fixed"), ("🔧", "working"), ("👀", "seen")]   # strongest first
+RANK = {"": 0, "seen": 1, "working": 2, "fixed": 3}
+# forum post tags — by emoji first, then by words in the tag name (ko / en / others)
+TAG_WORDS = [
+    ("fixed",   ("fixed", "resolved", "done", "완료", "해결", "수정됨", "corrig", "behoben", "исправ", "已修复", "naprawion", "corregid", "corrigid")),
+    ("working", ("working", "in progress", "progress", "진행", "처리 중", "수정 중", "작업 중", "en cours", "в работе", "处理中")),
+    ("seen",    ("seen", "checking", "investigat", "confirmed", "확인", "검토", "접수")),
+]
+
+def tag_state(tag):
+    emo = (tag.get("emoji_name") or "").strip()
+    for e, st in STATES:
+        if emo == e: return st
+    name = (tag.get("name") or "").lower()
+    for st, words in TAG_WORDS:
+        if any(w in name for w in words): return st
+    return ""
 
 def call(path, params=None):
     url = API + path + ("?" + urllib.parse.urlencode(params) if params else "")
@@ -73,7 +90,9 @@ def main():
     found = 0
     for ch in chans:
         ts = threads(guild, ch)
-        print(f"channel {ch}: {len(ts)} threads")
+        chan = call(f"/channels/{ch}") or {}
+        tags = {str(tg.get("id")): tag_state(tg) for tg in chan.get("available_tags") or []}
+        print(f"channel {ch}: {len(ts)} threads, tags " + ", ".join(f"{tg.get('name')}={tags[str(tg.get('id'))] or '-'}" for tg in chan.get("available_tags") or []))
         for t in ts:
             msgs = call(f"/channels/{t['id']}/messages", {"limit": 100}) or []
             msgs.sort(key=lambda m: m["id"])
@@ -90,9 +109,12 @@ def main():
                     reply = clean(m.get("content") or "")
                     if reply: rdate = m.get("timestamp", "")[5:10].replace("-", "."); break
             state = ""
+            for tid in t.get("applied_tags") or []:
+                st = tags.get(str(tid), "")
+                if RANK[st] > RANK[state]: state = st
             names = [(r.get("emoji") or {}).get("name") for r in first.get("reactions") or []]
             for emo, st in STATES:
-                if emo not in names: continue
+                if emo not in names or RANK[st] <= RANK[state]: continue
                 users = call(f"/channels/{t['id']}/messages/{first['id']}/reactions/{urllib.parse.quote(emo)}", {"limit": 100}) or []
                 if any(u.get("id") in devs for u in users): state = st; break
             if not reply and not state: continue
