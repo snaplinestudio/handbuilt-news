@@ -72,10 +72,10 @@
     },
     {
       "id": "HB-1130-8BD0",
-      "state": "seen",
+      "state": "fixed",
       "date": "12.01",
       "ver": "",
-      "reply": "",
+      "reply": "Спасибо за сообщение! Ошибка, из-за которой ножничный подъёмник не опускался, если на платформе стояли двое, исправлена в версии 0.9.2. Кроме того, теперь можно перелезть через перила и спрыгнуть с платформы. Steam обновит демо автоматически — если проблема повторится, пожалуйста, напишите нам снова.",
       "src": "discord"
     },
     {
@@ -88,10 +88,10 @@
     },
     {
       "id": "HB-1130-E0F9",
-      "state": "seen",
+      "state": "fixed",
       "date": "12.01",
       "ver": "",
-      "reply": "",
+      "reply": "Thanks for the report! The issue where formwork didn't appear in the foundation licence exam (only the red end posts were visible) is fixed in version 0.9.2. Licence exams are now always taken solo — if you're in a party, you'll leave it and enter on your own. Steam updates the demo automatically — if it happens again, please let us know.",
       "src": "discord"
     },
     {
