@@ -118,6 +118,14 @@
       "src": "discord"
     },
     {
+      "id": "HI-1208-110E",
+      "state": "",
+      "date": "12.08",
+      "ver": "",
+      "reply": "Thank you so much for enjoying the game. As a developer, there is no greater happiness than hearing that.\n\nI'll include the points you mentioned in the next demo update, together with a new job that is being added.\n\nAbout the slow turning while running: Shift is both the run key and the fine-adjustment key. Fine adjustment slows the view down so you can line things up precisely, for example when placing a block. I had left that slowdown on while running as well, because I was worried that switching it on and off depending on movement might make fine adjustment feel inconsistent or unpleasant. After your feedback I've reconsidered and changed it:\n\n- While you are running (holding Shift and moving), the view now turns at normal speed.\n- Fine adjustment still works as before when you stand still and hold Shift, and when you are operating equipment.\n- If you just take a short step while holding Shift to line something up, the view stays slow, so precise placement isn't disturbed.\n\nI've also added a \"Gamepad look sensitivity\" slider in Settings → General, so you can make looking around in walk mode faster with the controller.\n\nAnd no need to apologize about the excavator controls. Thank you for looking into it so carefully.\n\nIf anything ever feels uncomfortable, or there is a direction you'd like the game to go, please tell me anytime.",
+      "src": "discord"
+    },
+    {
       "id": "HI-1208-A9F2",
       "state": "fixed",
       "date": "12.08",
