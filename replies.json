@@ -111,7 +111,7 @@
     },
     {
       "id": "HI-1207-8EF8",
-      "state": "",
+      "state": "fixed",
       "date": "12.08",
       "ver": "",
       "reply": "Hi ankoman007, thank you for the detailed feedback, and sorry the controls felt unpleasant to use.\n\nYou're right: there are no default controller bindings yet, so every machine has to be set up by hand. And when you bind a button that is already in use, the game swaps the two actions on its own, which is likely how your tracks ended up on the wrong buttons. We'll check the points you raised and fix them.\n\nUntil then, there is a \"Custom\" option under the heavy equipment control setting. It puts the arm and the tracks on separate bindings so you can use both at once, and sticks respond to how far you push them.\n\nSince you've run real excavators, could you tell us which lever movements feel wrong: the direction, the speed, or how the functions combine? We also like your LB idea. Thanks for playing!",
