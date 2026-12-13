@@ -3,7 +3,7 @@
     {
       "id": "HB-1031-0E7D",
       "state": "fixed",
-      "date": "12.12",
+      "date": "12.13",
       "ver": "",
       "reply": "",
       "src": "discord"
@@ -11,7 +11,7 @@
     {
       "id": "HB-1031-1AD0",
       "state": "fixed",
-      "date": "12.12",
+      "date": "12.13",
       "ver": "",
       "reply": "",
       "src": "discord"
@@ -19,7 +19,7 @@
     {
       "id": "HB-1031-1DC3",
       "state": "seen",
-      "date": "12.12",
+      "date": "12.13",
       "ver": "",
       "reply": "",
       "src": "discord"
@@ -27,7 +27,7 @@
     {
       "id": "HB-1031-403E",
       "state": "fixed",
-      "date": "12.12",
+      "date": "12.13",
       "ver": "",
       "reply": "",
       "src": "discord"
@@ -35,7 +35,7 @@
     {
       "id": "HB-1031-552D",
       "state": "fixed",
-      "date": "12.12",
+      "date": "12.13",
       "ver": "",
       "reply": "",
       "src": "discord"
@@ -43,7 +43,7 @@
     {
       "id": "HB-1031-D4E1",
       "state": "fixed",
-      "date": "12.12",
+      "date": "12.13",
       "ver": "",
       "reply": "",
       "src": "discord"
@@ -51,7 +51,7 @@
     {
       "id": "HB-1031-D5AA",
       "state": "seen",
-      "date": "12.12",
+      "date": "12.13",
       "ver": "",
       "reply": "",
       "src": "discord"
@@ -96,7 +96,7 @@
     },
     {
       "id": "HB-1205-3BD3",
-      "state": "seen",
+      "state": "fixed",
       "date": "12.06",
       "ver": "",
       "reply": "Здравствуйте! Большое спасибо за подробный отчёт и лог — они нам очень помогли.\n\nВы правы: видеокарта здесь ни при чём. По логу видно, что игра подвисает на 0,3–1,4 секунды в моменты, когда процессор очищает память (сборка мусора), особенно при загрузке офиса, площадки и появлении техники. Это наша ошибка, а не вашего ноутбука — в обычное время игра у вас идёт на 135 FPS.\n\nЧасть причин мы уже исправили в обновлении 0.9.3 (лишняя перерисовка шлангов экскаватора, грязь на технике мешала объединять отрисовку, периодические подвисания на площадке). Сейчас мы дополнительно уменьшаем количество временной памяти, которую создаёт игра, чтобы такие подвисания стали реже и короче.\n\nПока что, если вы играете на ноутбуке, подключите, пожалуйста, зарядку и выберите в Windows режим питания «Максимальная производительность» — это заметно уменьшает подвисания.\n\nПосле выхода обновления напишите, пожалуйста, стало ли лучше. Спасибо, что играете!\n— Snapline Studio",
@@ -104,7 +104,7 @@
     },
     {
       "id": "HB-1210-6A3F",
-      "state": "working",
+      "state": "fixed",
       "date": "12.10",
       "ver": "",
       "reply": "Thanks for the report, and sorry about that — falling through the world should never happen. We're looking into it now.\n\nOne question if you remember: right before it happened, were you pushing the wheelbarrow or sitting on a machine (or getting off one)?\n\nWe'll post here when the fix is in.",
@@ -127,7 +127,7 @@
     },
     {
       "id": "HI-1208-110E",
-      "state": "",
+      "state": "fixed",
       "date": "12.08",
       "ver": "",
       "reply": "Thank you so much for enjoying the game. As a developer, there is no greater happiness than hearing that.\n\nI'll include the points you mentioned in the next demo update, together with a new job that is being added.\n\nAbout the slow turning while running: Shift is both the run key and the fine-adjustment key. Fine adjustment slows the view down so you can line things up precisely, for example when placing a block. I had left that slowdown on while running as well, because I was worried that switching it on and off depending on movement might make fine adjustment feel inconsistent or unpleasant. After your feedback I've reconsidered and changed it:\n\n- While you are running (holding Shift and moving), the view now turns at normal speed.\n- Fine adjustment still works as before when you stand still and hold Shift, and when you are operating equipment.\n- If you just take a short step while holding Shift to line something up, the view stays slow, so precise placement isn't disturbed.\n\nI've also added a \"Gamepad look sensitivity\" slider in Settings → General, so you can make looking around in walk mode faster with the controller.\n\nAnd no need to apologize about the excavator controls. Thank you for looking into it so carefully.\n\nIf anything ever feels uncomfortable, or there is a direction you'd like the game to go, please tell me anytime.",
