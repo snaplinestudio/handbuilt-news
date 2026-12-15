@@ -3,7 +3,7 @@
     {
       "id": "HB-1031-0E7D",
       "state": "fixed",
-      "date": "12.14",
+      "date": "12.15",
       "ver": "",
       "reply": "",
       "src": "discord"
@@ -11,7 +11,7 @@
     {
       "id": "HB-1031-1AD0",
       "state": "fixed",
-      "date": "12.14",
+      "date": "12.15",
       "ver": "",
       "reply": "",
       "src": "discord"
@@ -19,7 +19,7 @@
     {
       "id": "HB-1031-1DC3",
       "state": "seen",
-      "date": "12.14",
+      "date": "12.15",
       "ver": "",
       "reply": "",
       "src": "discord"
@@ -27,7 +27,7 @@
     {
       "id": "HB-1031-403E",
       "state": "fixed",
-      "date": "12.14",
+      "date": "12.15",
       "ver": "",
       "reply": "",
       "src": "discord"
@@ -35,7 +35,7 @@
     {
       "id": "HB-1031-552D",
       "state": "fixed",
-      "date": "12.14",
+      "date": "12.15",
       "ver": "",
       "reply": "",
       "src": "discord"
@@ -43,7 +43,7 @@
     {
       "id": "HB-1031-D4E1",
       "state": "fixed",
-      "date": "12.14",
+      "date": "12.15",
       "ver": "",
       "reply": "",
       "src": "discord"
@@ -51,7 +51,7 @@
     {
       "id": "HB-1031-D5AA",
       "state": "seen",
-      "date": "12.14",
+      "date": "12.15",
       "ver": "",
       "reply": "",
       "src": "discord"
@@ -108,6 +108,14 @@
       "date": "12.10",
       "ver": "",
       "reply": "Thanks for the report, and sorry about that — falling through the world should never happen. We're looking into it now.\n\nOne question if you remember: right before it happened, were you pushing the wheelbarrow or sitting on a machine (or getting off one)?\n\nWe'll post here when the fix is in.",
+      "src": "discord"
+    },
+    {
+      "id": "HB-1214-B082",
+      "state": "fixed",
+      "date": "12.14",
+      "ver": "",
+      "reply": "Hallo! Danke für die Meldung.\n\nDas Abkuppeln der Schaufel (T) hätte beim Schneeräum-Auftrag eigentlich gesperrt sein müssen. Das war es nicht, und das weiße Ding ist der Schnee aus der Schaufel, der fälschlich am leeren Wechsler hängen bleibt. Entschuldige bitte die Verwirrung.\n\nMit dem nächsten Update ist das Abkuppeln auf dieser Baustelle gesperrt. Bis dahin dort bitte nicht T drücken. Falls die Schaufel schon ab ist: Arm senken, mit dem leeren Wechsler gerade von hinten an die Schaufel heranfahren (näher als etwa 1 m) und T drücken. Oder den Auftrag neu starten.",
       "src": "discord"
     },
     {
