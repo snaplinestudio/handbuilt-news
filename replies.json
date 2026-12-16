@@ -3,7 +3,7 @@
     {
       "id": "HB-1031-0E7D",
       "state": "fixed",
-      "date": "12.15",
+      "date": "12.16",
       "ver": "",
       "reply": "",
       "src": "discord"
@@ -11,7 +11,7 @@
     {
       "id": "HB-1031-1AD0",
       "state": "fixed",
-      "date": "12.15",
+      "date": "12.16",
       "ver": "",
       "reply": "",
       "src": "discord"
@@ -19,7 +19,7 @@
     {
       "id": "HB-1031-1DC3",
       "state": "seen",
-      "date": "12.15",
+      "date": "12.16",
       "ver": "",
       "reply": "",
       "src": "discord"
@@ -27,7 +27,7 @@
     {
       "id": "HB-1031-403E",
       "state": "fixed",
-      "date": "12.15",
+      "date": "12.16",
       "ver": "",
       "reply": "",
       "src": "discord"
@@ -35,7 +35,7 @@
     {
       "id": "HB-1031-552D",
       "state": "fixed",
-      "date": "12.15",
+      "date": "12.16",
       "ver": "",
       "reply": "",
       "src": "discord"
@@ -43,7 +43,7 @@
     {
       "id": "HB-1031-D4E1",
       "state": "fixed",
-      "date": "12.15",
+      "date": "12.16",
       "ver": "",
       "reply": "",
       "src": "discord"
@@ -51,7 +51,7 @@
     {
       "id": "HB-1031-D5AA",
       "state": "seen",
-      "date": "12.15",
+      "date": "12.16",
       "ver": "",
       "reply": "",
       "src": "discord"
@@ -147,6 +147,14 @@
       "date": "12.08",
       "ver": "",
       "reply": "Hallo Loewebaer, vielen Dank für das Feedback!\nGenau daran arbeiten wir gerade: In Baumaschinen kann man künftig mit F4 die Ansicht wechseln – Fahrerkabine → Außenansicht (3. Person) → Draufsicht → Rückansicht. So sieht man genau, wo der Schutt in die Mulde fällt.\nDas kommt mit dem nächsten Update (Demo 0.9.4). Danke fürs Testen!",
+      "src": "discord"
+    },
+    {
+      "id": "HI-1215-5116",
+      "state": "seen",
+      "date": "12.15",
+      "ver": "",
+      "reply": "KEEPpang님, 자세한 제안 감사합니다!\n\n현장 전기 일을 잘 아시는 분 같아서 하나하나 꼼꼼히 읽었습니다. 접지부터 배관, 입선, 스위치와 전등 취부까지 이어지는 흐름은 지금 게임에 있는 기초와 벽체 공정 사이에 자연스럽게 들어갈 수 있을 것 같습니다. 그래서 어떤 순서로 넣는 게 좋을지 검토 목록에 올려 두었습니다. 고압 케이블 풀링이나 MOF, ASS, 변압기 교체 같은 수전설비 쪽은 규모가 큰 작업이라 따로 천천히 살펴보겠습니다.\n\n개인 공구는 지금 공구를 내 취향대로 고를 수 있는 개인화 상점을 준비하고 있습니다. 말씀해 주신 전동공구도 거기에 함께 담을 수 있도록 살펴보겠습니다.\n\n혹시 실제 현장에서 이 작업은 꼭 이렇게 한다거나, 초보가 자주 틀리는 부분이 있으면 편하게 더 알려 주세요. 게임을 만들 때 정말 큰 도움이 됩니다!",
       "src": "discord"
     }
   ]
