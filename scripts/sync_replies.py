@@ -133,5 +133,16 @@ def main():
         print(f"no change ({found} from Discord)")
     return 0
 
+def playlog():
+    """(12-18) 게임 플레이 기록 — 비공개 채널의 PLAYLOG 파일을 암호를 걸어 playlog 가지에(scripts/pull_playlog.py · 한 시간에 한 번). 답장 동기화와 따로 — 실패해도 답장엔 영향 없다"""
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import pull_playlog
+        pull_playlog.hourly()
+    except Exception as e:
+        print("playlog pull failed:", e)
+
 if __name__ == "__main__":
-    sys.exit(main())
+    rc = main()
+    playlog()
+    sys.exit(rc)
