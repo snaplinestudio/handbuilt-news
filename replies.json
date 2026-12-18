@@ -1,9 +1,25 @@
 {
   "items": [
     {
+      "id": "HB-1031-0E7D",
+      "state": "fixed",
+      "date": "12.18",
+      "ver": "",
+      "reply": "",
+      "src": "discord"
+    },
+    {
       "id": "HB-1031-1AD0",
       "state": "fixed",
-      "date": "11.30",
+      "date": "12.18",
+      "ver": "",
+      "reply": "",
+      "src": "discord"
+    },
+    {
+      "id": "HB-1031-1DC3",
+      "state": "seen",
+      "date": "12.18",
       "ver": "",
       "reply": "",
       "src": "discord"
@@ -11,7 +27,31 @@
     {
       "id": "HB-1031-403E",
       "state": "fixed",
-      "date": "11.30",
+      "date": "12.18",
+      "ver": "",
+      "reply": "",
+      "src": "discord"
+    },
+    {
+      "id": "HB-1031-552D",
+      "state": "fixed",
+      "date": "12.18",
+      "ver": "",
+      "reply": "",
+      "src": "discord"
+    },
+    {
+      "id": "HB-1031-D4E1",
+      "state": "fixed",
+      "date": "12.18",
+      "ver": "",
+      "reply": "",
+      "src": "discord"
+    },
+    {
+      "id": "HB-1031-D5AA",
+      "state": "seen",
+      "date": "12.18",
       "ver": "",
       "reply": "",
       "src": "discord"
@@ -31,11 +71,51 @@
       "reply": "Merci pour le signalement ! Le godet de talus posé à l'envers près de la pelle de 22 t est corrigé dans la version 0.9.1. Steam met la démo à jour automatiquement — si le problème revient, n'hésitez pas à nous le redire."
     },
     {
+      "id": "HB-1130-8BD0",
+      "state": "fixed",
+      "date": "12.01",
+      "ver": "",
+      "reply": "Спасибо за сообщение! Ошибка, из-за которой ножничный подъёмник не опускался, если на платформе стояли двое, исправлена в версии 0.9.2. Кроме того, теперь можно перелезть через перила и спрыгнуть с платформы. Steam обновит демо автоматически — если проблема повторится, пожалуйста, напишите нам снова.",
+      "src": "discord"
+    },
+    {
       "id": "HB-1130-A6B0",
-      "state": "",
+      "state": "fixed",
       "date": "11.30",
       "ver": "",
       "reply": "테스트 완료",
+      "src": "discord"
+    },
+    {
+      "id": "HB-1130-E0F9",
+      "state": "fixed",
+      "date": "12.01",
+      "ver": "",
+      "reply": "Thanks for the report! The issue where formwork didn't appear in the foundation licence exam (only the red end posts were visible) is fixed in version 0.9.2. Licence exams are now always taken solo — if you're in a party, you'll leave it and enter on your own. Steam updates the demo automatically — if it happens again, please let us know.",
+      "src": "discord"
+    },
+    {
+      "id": "HB-1205-3BD3",
+      "state": "fixed",
+      "date": "12.06",
+      "ver": "",
+      "reply": "Здравствуйте! Большое спасибо за подробный отчёт и лог — они нам очень помогли.\n\nВы правы: видеокарта здесь ни при чём. По логу видно, что игра подвисает на 0,3–1,4 секунды в моменты, когда процессор очищает память (сборка мусора), особенно при загрузке офиса, площадки и появлении техники. Это наша ошибка, а не вашего ноутбука — в обычное время игра у вас идёт на 135 FPS.\n\nЧасть причин мы уже исправили в обновлении 0.9.3 (лишняя перерисовка шлангов экскаватора, грязь на технике мешала объединять отрисовку, периодические подвисания на площадке). Сейчас мы дополнительно уменьшаем количество временной памяти, которую создаёт игра, чтобы такие подвисания стали реже и короче.\n\nПока что, если вы играете на ноутбуке, подключите, пожалуйста, зарядку и выберите в Windows режим питания «Максимальная производительность» — это заметно уменьшает подвисания.\n\nПосле выхода обновления напишите, пожалуйста, стало ли лучше. Спасибо, что играете!\n— Snapline Studio",
+      "src": "discord"
+    },
+    {
+      "id": "HB-1210-6A3F",
+      "state": "fixed",
+      "date": "12.10",
+      "ver": "",
+      "reply": "Thanks for the report, and sorry about that — falling through the world should never happen. We're looking into it now.\n\nOne question if you remember: right before it happened, were you pushing the wheelbarrow or sitting on a machine (or getting off one)?\n\nWe'll post here when the fix is in.",
+      "src": "discord"
+    },
+    {
+      "id": "HB-1214-B082",
+      "state": "fixed",
+      "date": "12.14",
+      "ver": "",
+      "reply": "Hallo! Danke für die Meldung.\n\nDas Abkuppeln der Schaufel (T) hätte beim Schneeräum-Auftrag eigentlich gesperrt sein müssen. Das war es nicht, und das weiße Ding ist der Schnee aus der Schaufel, der fälschlich am leeren Wechsler hängen bleibt. Entschuldige bitte die Verwirrung.\n\nMit dem nächsten Update ist das Abkuppeln auf dieser Baustelle gesperrt. Bis dahin dort bitte nicht T drücken. Falls die Schaufel schon ab ist: Arm senken, mit dem leeren Wechsler gerade von hinten an die Schaufel heranfahren (näher als etwa 1 m) und T drücken. Oder den Auftrag neu starten.",
       "src": "discord"
     },
     {
@@ -44,6 +124,46 @@
       "date": "11.30",
       "ver": "",
       "reply": "Thanks a lot! Really glad you're enjoying it. More jobs and machines are on the way."
+    },
+    {
+      "id": "HI-1207-8EF8",
+      "state": "fixed",
+      "date": "12.08",
+      "ver": "",
+      "reply": "Hi ankoman007, thank you for the detailed feedback, and sorry the controls felt unpleasant to use.\n\nYou're right: there are no default controller bindings yet, so every machine has to be set up by hand. And when you bind a button that is already in use, the game swaps the two actions on its own, which is likely how your tracks ended up on the wrong buttons. We'll check the points you raised and fix them.\n\nUntil then, there is a \"Custom\" option under the heavy equipment control setting. It puts the arm and the tracks on separate bindings so you can use both at once, and sticks respond to how far you push them.\n\nSince you've run real excavators, could you tell us which lever movements feel wrong: the direction, the speed, or how the functions combine? We also like your LB idea. Thanks for playing!",
+      "src": "discord"
+    },
+    {
+      "id": "HI-1208-110E",
+      "state": "fixed",
+      "date": "12.08",
+      "ver": "",
+      "reply": "Thank you so much for enjoying the game. As a developer, there is no greater happiness than hearing that.\n\nI'll include the points you mentioned in the next demo update, together with a new job that is being added.\n\nAbout the slow turning while running: Shift is both the run key and the fine-adjustment key. Fine adjustment slows the view down so you can line things up precisely, for example when placing a block. I had left that slowdown on while running as well, because I was worried that switching it on and off depending on movement might make fine adjustment feel inconsistent or unpleasant. After your feedback I've reconsidered and changed it:\n\n- While you are running (holding Shift and moving), the view now turns at normal speed.\n- Fine adjustment still works as before when you stand still and hold Shift, and when you are operating equipment.\n- If you just take a short step while holding Shift to line something up, the view stays slow, so precise placement isn't disturbed.\n\nI've also added a \"Gamepad look sensitivity\" slider in Settings → General, so you can make looking around in walk mode faster with the controller.\n\nAnd no need to apologize about the excavator controls. Thank you for looking into it so carefully.\n\nIf anything ever feels uncomfortable, or there is a direction you'd like the game to go, please tell me anytime.",
+      "src": "discord"
+    },
+    {
+      "id": "HI-1208-A9F2",
+      "state": "fixed",
+      "date": "12.08",
+      "ver": "",
+      "reply": "Hallo Loewebaer, vielen Dank für das Feedback!\nGenau daran arbeiten wir gerade: In Baumaschinen kann man künftig mit F4 die Ansicht wechseln – Fahrerkabine → Außenansicht (3. Person) → Draufsicht → Rückansicht. So sieht man genau, wo der Schutt in die Mulde fällt.\nDas kommt mit dem nächsten Update (Demo 0.9.4). Danke fürs Testen!",
+      "src": "discord"
+    },
+    {
+      "id": "HI-1215-14BC",
+      "state": "seen",
+      "date": "12.16",
+      "ver": "",
+      "reply": "¡Gracias por jugar y por tu mensaje! Queremos mejorar el juego, así que nos ayudaría mucho saber qué parte te gustaría que mejoráramos: los controles, el rendimiento, la traducción, algún trabajo o máquina en concreto… Cualquier detalle nos sirve. 🙂",
+      "src": "discord"
+    },
+    {
+      "id": "HI-1215-5116",
+      "state": "seen",
+      "date": "12.15",
+      "ver": "",
+      "reply": "KEEPpang님, 자세한 제안 감사합니다!\n\n현장 전기 일을 잘 아시는 분 같아서 하나하나 꼼꼼히 읽었습니다. 접지부터 배관, 입선, 스위치와 전등 취부까지 이어지는 흐름은 지금 게임에 있는 기초와 벽체 공정 사이에 자연스럽게 들어갈 수 있을 것 같습니다. 그래서 어떤 순서로 넣는 게 좋을지 검토 목록에 올려 두었습니다. 고압 케이블 풀링이나 MOF, ASS, 변압기 교체 같은 수전설비 쪽은 규모가 큰 작업이라 따로 천천히 살펴보겠습니다.\n\n개인 공구는 지금 공구를 내 취향대로 고를 수 있는 개인화 상점을 준비하고 있습니다. 말씀해 주신 전동공구도 거기에 함께 담을 수 있도록 살펴보겠습니다.\n\n혹시 실제 현장에서 이 작업은 꼭 이렇게 한다거나, 초보가 자주 틀리는 부분이 있으면 편하게 더 알려 주세요. 게임을 만들 때 정말 큰 도움이 됩니다!",
+      "src": "discord"
     }
   ]
 }
