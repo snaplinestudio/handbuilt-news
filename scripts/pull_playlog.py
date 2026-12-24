@@ -79,7 +79,8 @@ def pull(out):
         if len(msgs) < 100: break
     if lines:
         with open(idx, "a", encoding="utf-8") as f: f.writelines(lines)
-    json.dump({"after": after, "at": time.strftime("%Y-%m-%d %H:%M:%S")}, open(st, "w", encoding="utf-8"))
+    was = json.load(open(st, encoding="utf-8")).get("after", "0") if os.path.exists(st) else "0"
+    if after != was: json.dump({"after": after, "at": time.strftime("%Y-%m-%d %H:%M:%S")}, open(st, "w", encoding="utf-8"))   # 새 글이 없으면 그대로 — 빈 기록을 안 남긴다
     print("new files: %d, last message %s" % (got, after))
     return 0
 
@@ -89,9 +90,9 @@ def git(*a, cwd=None):
 
 
 def hourly():
-    """sync_replies.py 가 10분마다 부른다 — 한 시간에 한 번(정각~10분)만 playlog 가지를 받아 새 파일을 더해 올린다"""
+    """sync_replies.py 가 부를 때마다 playlog 가지를 받아 새 파일을 더해 올린다.
+    (12-24) 전엔 「정각~10분에 불렸을 때만」 이었는데 GitHub 예약 실행이 하루 네댓 번, 아무 분에나 돌아서 거의 안 걸렸다 — 12-22 뒤로 기록이 안 모였다"""
     if not TOKEN: return
-    if time.gmtime().tm_min >= 10 and not os.environ.get("PLAYLOG_FORCE"): return
     repo = os.path.abspath(os.path.join(HERE, ".."))
     wt = os.path.join(tempfile.gettempdir(), "playlog-wt")
     if os.path.exists(wt): shutil.rmtree(wt, ignore_errors=True)
